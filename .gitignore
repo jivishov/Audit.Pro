@@ -1,0 +1,16 @@
+node_modules/
+out/
+release/
+coverage/
+.cache/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets/
